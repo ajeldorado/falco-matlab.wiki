@@ -1,10 +1,10 @@
 FALCO can perform focal plane wavefront control using [Electric Field Conjugation (EFC)](https://doi.org/10.1117/12.733122) or [Stroke Minimization](https://doi.org/10.1364/AO.48.006296). A comparison is [here](https://doi.org/10.1117/1.JATIS.2.1.011009). The controllers included in FALCO are:<br/>
 a) EFC<br/>
-&nsbp    i) grid-search<br/>
-&emsp    ii) planned (i.e.,scheduled)<br/>
+    i) grid-search<br/>
+    ii) planned (i.e.,scheduled)<br/>
 b) [NOT IN STANDARD USE. Requires an install of *CVX Professional* and *Mosek* or *Gurobi*.] Constrained EFC or Stroke Minimization<br/>
-<emsp/>    i) grid-search<br/>
-<emsp/>    ii) planned (i.e.,scheduled)<br/>
+    i) grid-search<br/>
+    ii) planned (i.e.,scheduled)<br/>
 
 
 # EFC
