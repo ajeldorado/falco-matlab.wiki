@@ -19,9 +19,9 @@ The two EFC options differ based on how these parameters are chosen.
 ### Explanation
 
 ### Usage example
-*mp.controller = 'gridsearchEFC';* %--case insensitive
-*mp.ctrl.log10regVec = -6:1/2:-2;* %--log10 of the regularization exponents to try (often called Beta values)
-*mp.ctrl.dmfacVec = [0.5,0.75,1];* %--Proportional gain terms to try applying to the total DM delta command.
+*mp.controller = 'gridsearchEFC';* %--Note: name is case insensitive <br/>
+*mp.ctrl.log10regVec = -6:1/2:-2;* %--log10 of the regularization exponents to try (often called Beta values) <br/>
+*mp.ctrl.dmfacVec = [0.5,0.75,1];* %--Proportional gain terms to try applying to the total DM delta command. <br/>
 
 ## Planned EFC
 ### Explanation
