@@ -17,9 +17,13 @@ The two EFC options differ based on how these parameters are chosen.
 
 ## Grid-search EFC
 ### Explanation
+The simplest--but not necessarily the best or fastest control strategy--is to let the controller take the step that improves the average normalized intensity in the dark hole the most. To do this, choose the grid-search controller, which computes and compares the average normalized intensity for every combination of regularization value and proportional gain. 
+
+You have the option of getting the resulting dark hole from the actual images or from what the model expects the dark hole to be. This is set by the optional flag *mp.ctrl.flagUseModel*, whose default is false. Obtaining all the true images can take a very long time if you are using a testbed or a PROPER model, in which case you may want to set *mp.ctrl.flagUseModel = false;*. When using the simple, toy optical models to generate images, the results and time taken should be about the same either way.
 
 ### Usage example
 *mp.controller = 'gridsearchEFC';* %--Note: name is case insensitive <br/>
+*mp.dm_ind = [1 2 ];*              %--vector of DMs used in controller at ANY time (not necessarily all at once or all the time).<br/> 
 *mp.ctrl.log10regVec = -6:1/2:-2;* %--log10 of the regularization exponents to try (often called Beta values) <br/>
 *mp.ctrl.dmfacVec = [0.5,0.75,1];* %--Proportional gain terms to try applying to the total DM delta command. <br/>
 
