@@ -27,9 +27,34 @@ You have the option of getting the resulting dark hole from the actual images or
 *mp.ctrl.log10regVec = -6:1/2:-2;* %--log10 of the regularization exponents to try (often called Beta values) <br/>
 *mp.ctrl.dmfacVec = [0.5,0.75,1];* %--Proportional gain terms to try applying to the total DM delta command. <br/>
 
+
 ## Planned EFC
+
 ### Explanation
+Planned EFC lets you create your own schedule of what the regularization should be; currently, the proportional gain is not directly schedulable with planned EFC. With planned EFC, you can choose:
+* when to re-linearize the control Jacobian about the latest DM settings.
+* when to specify the regularization directly
+* when to perform a grid search over the regularization and proportional gain.
+You define these with rows in a scheduling matrix called *mp.ctrl.sched_mat*, which is then used by the function *falco_ctrl_EFC_schedule_generator.m*. 
+ 
+Here is the explanation for what the value in each column of *mp.ctrl.sched_mat* means:
+* Column 1: Number of iterations in this stage 
+* Column 2: log10(regularization) value. If there is any imaginary part, the whole imaginary component is a placeholder that is replaced by the current "best" regularization value found by the latest grid search. 
+* Column 3: Which DMs to use (e.g., 12, 128, 129, or 1289) for control. Numbers have to be jammed together and can be in any order.  
+* Column 4: flag (0 = false, 1 = true), whether to re-linearize the control Jacobian at that iteration.
+* Column 5: flag (0 = false, 1 = true), whether to perform an EFC parameter grid search to find the set giving the best contrast. The imaginary part of the log10(regularization) in column 2 is replaced for that iteration with the optimal log10(regularization).
 
-### Usage example
+A row starting with [0, 0, 0, 1...] is for relinearizing only at that time
 
+
+### Usage example (for learning syntax only)
+mp.sched_mat = [...
+    5, 1j, 12, 1, 1;...    % = Perform 5 iterations of grid-search EFC using DMs 1 and 2. Relinearize the Jacobian each iteration. 
+   10, 1j-1, 12, 1, 1;... % = Perform 5 iterations using DMs 1 and 2. The log10(regularization) is -1 smaller than the value chosen by the grid search. Relinearize the Jacobian each iteration. 
+    0, 0, 0, 1, 0;...      % = Relinearize the Jacobian once, and don't do anything else.
+   10, 1j, 12, 0, 1;...    % = Perform 10 iterations of grid-search EFC using DMs 1 and 2. No re-linearization performed.
+   5,  -2, 12, 0, 0;...    % = Perform five iterations of EFC with log10(regularization) = -2 using DMs 1 and 2.
+   ];
+
+[mp.Nitr, mp.relinItrVec, mp.gridSearchItrVec, mp.ctrl.log10regSchedIn, mp.dm_ind_sched] = falco_ctrl_EFC_schedule_generator(mp.ctrl.sched_mat); %--Get the necessary vectors created from your scheduling matrix. 
 
