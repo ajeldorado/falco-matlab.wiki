@@ -49,10 +49,10 @@ Here is the explanation for what the value in each column of *mp.ctrl.sched_mat*
 ### Usage example (for learning syntax only)
 *mp.controller = 'plannedEFC';* %--Note: name is case insensitive <br/>
 *mp.dm_ind = [1 2 ];*              %--vector of DMs used in controller at ANY time (not necessarily all at once or all the time).<br/> 
-*mp.ctrl.log10regVec = -6:1/2:-2;* %--log10 of the regularization exponents to try (often called Beta values) <br/>
-*mp.ctrl.dmfacVec = [0.5,0.75,1];* %--Proportional gain terms to try applying to the total DM delta command. <br/>
+*mp.ctrl.log10regVec = -6:1/2:-2;* %--log10(regularization) values to try (often called Beta values). Used only during grid-search steps. <br/>
+*mp.ctrl.dmfacVec = [0.5,0.75,1];* %--Proportional gain terms to try applying to the total DM delta command. Used only during grid-search steps. <br/>
 *mp.sched_mat = [...* <br/>
-    *5, 1j, 12, 1, 1;...*    % = Perform 5 iterations of grid-search EFC using DMs 1 and 2. Relinearize the Jacobian each iteration.<br/> 
+    *5, 1j, 12, 1, 1;...*    % = Perform 5 iterations of grid-search EFC using DMs 1 and 2. Relinearize the Jacobian each iteration. <br/> 
    *10, 1j-1, 12, 1, 1;...* % = Perform 5 iterations using DMs 1 and 2. The log10(regularization) is -1 smaller than the value chosen by the grid search. Relinearize the Jacobian each iteration.<br/> 
     *0, 0, 0, 1, 0;...*      % = Relinearize the Jacobian once, and don't do anything else.<br/>
    *10, 1j, 12, 0, 1;...*    % = Perform 10 iterations of grid-search EFC using DMs 1 and 2. No re-linearization performed.<br/>
