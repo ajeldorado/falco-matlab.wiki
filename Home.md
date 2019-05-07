@@ -2,7 +2,7 @@
 
 We will be adding new material piece by piece. The first documentation will focus on examples, with much of the finer detail left to the comments within the code for now. Then we will explain how to change the most important settings, such as the telescope aperture, coronagraph masks, and estimator and controller settings.
 
- # FALCO
+# FALCO
 
 Fast Linear Least-Squares Coronagraph Optimization (FALCO) software package
 
@@ -11,23 +11,6 @@ DOI: 10.1117/12.2313812
 
 Developed by A.J. Riggs at the Jet Propulsion Laboratory, California Institute of Technology.
 Significant contributions and testing were done by Garreth Ruane, Erkin Sidick, and Carl Coker.
-
-
-# Version History
-
-Upcoming: In Version 3.1, there will be the first "full models" that differ from the compact model and look like actual testbeds or instrument layouts. More coronagraph types will be added back in that were not fully converted in the Version 3.0 release.
-
-February 28, 2018: Version 3.0 released. Version 3 should be the first stable version of FALCO and be supported for some time. Version 3 was re-designed to be expandable for many people's different needs and uses without them having to overwrite each other's features.
-  - Wavefront estimation added (pairwise probing with batch process and Kalman filter).
-  - propcustom_dm.m added to allow use of different DM actuator influence functions.
-  - Config file loaded first in the main script rather than afterward. Makes everything much easier to read and modify.
-  - Optical models top-level changed from coronagraph type to layout (i.e., which bench or instrument). This makes FALCO more expandable for different people's uses.
-  - Scalar vortex model added from Garreth Ruane.
-  - Many changes to syntax and variable names to make code more uniform, simpler, and easier to expand upon.
-
-October 10, 2018:  Version 2.0 released. HLC design code added. Many more features added and syntax changes.
-
-April 11, 2018:    Version 1.0 released. Wavefront control functionality for LC, SPLC, and VC coronagraphs.
 
  
 # What is FALCO?
@@ -39,11 +22,12 @@ The Fast Linearized Coronagraph Optimizer (FALCO) is an open-source toolbox of r
 
 FALCO is provided as-is and has no guarantee of performance. Nevertheless, reasonable attempts have been made to debug and troubleshoot the code, and the developers are still using and improving the software.
 
-## DOCUMENTATION: 
+#### DOCUMENTATION:  
 We will experiment with the best way to document the code. For now we will try the Github Wiki at [https://github.com/ajeldorado/falco-matlab/wiki](https://github.com/ajeldorado/falco-matlab/wiki). 
 
-## FORUM: 
+#### FORUM:  
 There is now a forum at [www.tapatalk.com/groups/falco/](www.tapatalk.com/groups/falco/) for you to ask us questions about FALCO such as, "Why can't I find any documentation?" If there is anything especially confusing about FALCO, please ask for documentation on that topic and we will prioritize it.
+
 
 # Matlab Versions and Libraries
 
@@ -71,6 +55,23 @@ FALCO was written primarily on the MacOS operating system and used to a lesser e
 4) Now go ahead and try some of the other example scripts in *falco-matlab/main*, which start with "EXAMPLE_", again adjusting the path definitions for the FALCO and PROPER libraries. For this initial functionality test, in the main script you should set the number of wavelengths to 1 (mp.Nsbp = 1;) and turn off the parallel computing  flag (mp.flagParfor = false;) for it to run quickly. I recommend finding the script closest to your intended purpose and starting to make changes from a copy of that.
 
 5) (Optional--not used for regular functionality.) Download CVX from [cvxr.com](cvxr.com). Wherever you decide to unzip and place the PROPER library on your machine, add the path to the CVX directory to the MATLAB path (similar to how it was done for PROPER). Then, perform the CVX installation instructions listed on the CVX website.
+
+
+# Version History
+
+Upcoming: In Version 3.1, there will be the first "full models" that differ from the compact model and look like actual testbeds or instrument layouts. More coronagraph types will be added back in that were not fully converted in the Version 3.0 release.
+
+February 28, 2018: Version 3.0 released. Version 3 should be the first stable version of FALCO and be supported for some time. Version 3 was re-designed to be expandable for many people's different needs and uses without them having to overwrite each other's features.
+  - Wavefront estimation added (pairwise probing with batch process and Kalman filter).
+  - propcustom_dm.m added to allow use of different DM actuator influence functions.
+  - Config file loaded first in the main script rather than afterward. Makes everything much easier to read and modify.
+  - Optical models top-level changed from coronagraph type to layout (i.e., which bench or instrument). This makes FALCO more expandable for different people's uses.
+  - Scalar vortex model added from Garreth Ruane.
+  - Many changes to syntax and variable names to make code more uniform, simpler, and easier to expand upon.
+
+October 10, 2018:  Version 2.0 released. HLC design code added. Many more features added and syntax changes.
+
+April 11, 2018:    Version 1.0 released. Wavefront control functionality for LC, SPLC, and VC coronagraphs.
 
 
 # Legal Notices
