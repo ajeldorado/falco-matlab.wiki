@@ -49,12 +49,12 @@ A row starting with [0, 0, 0, 1...] is for relinearizing only at that time
 
 ### Usage example (for learning syntax only)
 mp.sched_mat = [...
-    5, 1j, 12, 1, 1;...    % = Perform 5 iterations of grid-search EFC using DMs 1 and 2. Relinearize the Jacobian each iteration. 
-   10, 1j-1, 12, 1, 1;... % = Perform 5 iterations using DMs 1 and 2. The log10(regularization) is -1 smaller than the value chosen by the grid search. Relinearize the Jacobian each iteration. 
-    0, 0, 0, 1, 0;...      % = Relinearize the Jacobian once, and don't do anything else.
-   10, 1j, 12, 0, 1;...    % = Perform 10 iterations of grid-search EFC using DMs 1 and 2. No re-linearization performed.
-   5,  -2, 12, 0, 0;...    % = Perform five iterations of EFC with log10(regularization) = -2 using DMs 1 and 2.
-   ];
+    5, 1j, 12, 1, 1;...    % = Perform 5 iterations of grid-search EFC using DMs 1 and 2. Relinearize the Jacobian each iteration.<br/> 
+   10, 1j-1, 12, 1, 1;... % = Perform 5 iterations using DMs 1 and 2. The log10(regularization) is -1 smaller than the value chosen by the grid search. Relinearize the Jacobian each iteration.<br/> 
+    0, 0, 0, 1, 0;...      % = Relinearize the Jacobian once, and don't do anything else.<br/>
+   10, 1j, 12, 0, 1;...    % = Perform 10 iterations of grid-search EFC using DMs 1 and 2. No re-linearization performed.<br/>
+   5,  -2, 12, 0, 0;...    % = Perform five iterations of EFC with log10(regularization) = -2 using DMs 1 and 2.<br/>
+   ];<br/>
 
-[mp.Nitr, mp.relinItrVec, mp.gridSearchItrVec, mp.ctrl.log10regSchedIn, mp.dm_ind_sched] = falco_ctrl_EFC_schedule_generator(mp.ctrl.sched_mat); %--Get the necessary vectors created from your scheduling matrix. 
+[mp.Nitr, mp.relinItrVec, mp.gridSearchItrVec, mp.ctrl.log10regSchedIn, mp.dm_ind_sched] = falco_ctrl_EFC_schedule_generator(mp.ctrl.sched_mat); %--Get the necessary vectors created from your scheduling matrix. <br/>
 
