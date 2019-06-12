@@ -14,7 +14,7 @@ You do not have to define `mp.compact.flagGenPupil` or `mp.full.flagGenPupil` be
 The provided options for telescope apertures are set by the _case-insensitive_ variable `mp.whichPupil` and are listed below:
 
 ## 'SIMPLE'
-The option `mp.whichPupil='SIMPLE'` allows the user to generate simple geometric apertures. It can generate a circular or annular-opening pupil with radial struts placed at the specified angles. The inputs to the pupil generating function, `falco-matlab/lib/masks/falco_gen_pupil_Simple.m`, are contained in the fields of a structure
+The option `mp.whichPupil='SIMPLE'` allows the user to generate simple geometric apertures. It can generate a circular or annular-opening pupil with radial struts placed at the specified angles. The inputs to the pupil generating function, `falco-matlab/lib/masks/falco_gen_pupil_Simple.m`, are contained in the fields of a structure. All the available structures are listed below (and all must be defined). The code below shows the setup assuming the values are defined ahead of time in structure `mp.P1`.
 
 * `inputs.Nbeam = mp.P1.full.Nbeam; % number of points across the pupil diameter`
 * `inputs.OD = mp.P1.ODnorm; % outer diameter of the aperture [normalized to pupil diameter]`
