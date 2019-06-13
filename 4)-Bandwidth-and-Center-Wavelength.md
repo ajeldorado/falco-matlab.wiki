@@ -1,4 +1,4 @@
-![asdf](https://www.dropbox.com/s/8ibv63holxz7n5f/doc_FALCO_bandpasses_wavelengths.png?dl=0)
+![asdf](/Users/ajriggs/Dropbox/pres/doc_FALCO_bandpasses_wavelengths.png)
 
 ![Diagrams of wavelength and bandpass configurations (page 1)](https://www.dropbox.com/s/8ibv63holxz7n5f/doc_FALCO_bandpasses_wavelengths.png?dl=0)
 
