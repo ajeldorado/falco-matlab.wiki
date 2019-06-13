@@ -23,11 +23,7 @@ The Fast Linearized Coronagraph Optimizer (FALCO) is an open-source toolbox of r
 FALCO is provided as-is and has no guarantee of performance. Nevertheless, reasonable attempts have been made to debug and troubleshoot the code, and the developers are still using and improving the software.
 
 #### DOCUMENTATION:  
-We will experiment with the best way to document the code. For now we will try the Github Wiki at [https://github.com/ajeldorado/falco-matlab/wiki](https://github.com/ajeldorado/falco-matlab/wiki). 
-
-#### FORUM:  
-There is now a forum at [www.tapatalk.com/groups/falco/](www.tapatalk.com/groups/falco/) for you to ask us questions about FALCO such as, "Why can't I find any documentation?" If there is anything especially confusing about FALCO, please ask for documentation on that topic and we will prioritize it.
-
+For now, the only documentation is available at the Github Wiki at [https://github.com/ajeldorado/falco-matlab/wiki](https://github.com/ajeldorado/falco-matlab/wiki). 
 
 # Version History
 
