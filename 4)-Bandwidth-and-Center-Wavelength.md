@@ -3,5 +3,3 @@ https://www.dropbox.com/s/xn2s04tung43sp5/doc_FALCO_bandpasses_wavelengths.pdf?d
 
 ![](https://www.dropbox.com/s/8ibv63holxz7n5f/doc_FALCO_bandpasses_wavelengths.png)
 
-[[https://www.dropbox.com/s/8ibv63holxz7n5f/doc_FALCO_bandpasses_wavelengths.png|alt=page 1]]
-
