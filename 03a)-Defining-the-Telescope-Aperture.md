@@ -24,10 +24,12 @@ The option `mp.whichPupil='SIMPLE'` allows the user to generate simple geometric
 * `inputs.wStrut = mp.P1.wStrut; % scalar, width of the struts [normalized to pupil diameter]`
 * `inputs.Npad = 2^(nextpow2(mp.P1.full.Nbeam)); % number of points across the array containing the beam`
 * `inputs.stretch = mp.P1.stretch; % Create an elliptical aperture by changing Nbeam along the horizontal direction by a factor of stretch`
-
+* `mask = falco_gen_pupil_Simple(inputs);`
 
 ## 'SIMPLEPROPER'
 This is the same as the 'SIMPLE' option except that PROPER is used to generate the shapes. The stretch option has not been included yet.
+
+## 'Keck'
 
 ## 'WFIRST180718'
 
