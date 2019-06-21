@@ -11,4 +11,4 @@ The supported types of coronagraphs are:
 
 If it wasn't clear from the descriptions above, any of the cases above can include a pupil apodizer by setting the apodizer flag to true, `mp.flagApod = true`. Otherwise, set the flag to false.
 
-Other types of coronagraphs are not currently included. PIAA is not included because it requires higher fidelity than Fresnel diffraction to model correctly.
+Other types of coronagraphs are not currently included. PIAA is not included because we do not have experience with the sampling requirements needed for accurate propagation .
