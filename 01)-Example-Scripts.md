@@ -1,5 +1,3 @@
-### _under development_
-
 # Simple Examples
 
 Please look at files in the folder `falco-matlab/main/` starting with `EXAMPLE_main_*` to see several working example scripts of what FALCO can do. All the scripts in this folder use a toy full model that includes only the key planes for the coronagraph. These are useful for coronagraph design or basic testing of an optical system. To see an example that includes all the optics with aberrations, read the next section.
@@ -19,13 +17,13 @@ All the pieces of the end-to-end WFIRST CGI diffractive optics model are availab
 
 4. The WFIRST CGI example scripts are located in the FALCO repository in the folder _falco-matlab/wfirst_modeling/_. 
 The scripts for the three **baselined** CGI coronagraph modes are:
-1. **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLC_yield.m`
-2. **SPC for spectroscopy**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_SPC_IFS_baseline.m`
-3. **SPC for wide-FOV imaging**: _no script yet_
+* **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLC_yield.m`
+* **SPC for spectroscopy**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_SPC_IFS_baseline.m`
+* **SPC for wide-FOV imaging**: _no script yet_
 
 If you have **custom** coronagraph designs that you want to use instead, you can use the modified versions in which you have to specify the mask files in a similar format to the baselined designs:
-1. **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLCcustom_yield.m`
-2. **SPC for spectroscopy**: `EXAMPLE_defaults_WFIRST_PhaseB_PROPER_SPC_IFS_custom.m`
+* **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLCcustom_yield.m`
+* **SPC for spectroscopy**: `EXAMPLE_defaults_WFIRST_PhaseB_PROPER_SPC_IFS_custom.m`
 
 Near the beginning of these scripts, make sure to add the MATLAB path the directories for the CGI proper models. For example:
 `%--Functions for when the full model uses PROPER`
