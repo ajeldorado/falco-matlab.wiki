@@ -26,6 +26,9 @@ If you have **custom** coronagraph designs that you want to use instead, you can
 * **SPC for spectroscopy**: `EXAMPLE_defaults_WFIRST_PhaseB_PROPER_SPC_IFS_custom.m`
 
 Near the beginning of these scripts, make sure to add the MATLAB path the directories for the CGI proper models. For example:
-`%--Functions for when the full model uses PROPER`
-`addpath('~/Repos/proper-models/wfirst_cgi/models_phaseb/matlab');`
-`addpath('~/Repos/proper-models/wfirst_cgi/models_phaseb/matlab/examples');`
+* `%--Functions for when the full model uses PROPER`
+* `addpath('~/Repos/proper-models/wfirst_cgi/models_phaseb/matlab');`
+* `addpath('~/Repos/proper-models/wfirst_cgi/models_phaseb/matlab/examples');`
+You will also need to change the value of this variable, `mp.full.input_field_rootname`, which is the absolute path and filename prefix of the pupil E-field files that need to be saved out from the PROPER model.
+
+Ignore everything in each of these scripts after the line saying, `% FLUX RATIO NOISE (FRN) ANALYSIS SECTIONS`. That code computes tables of performance values used for planet yield performance. The actual calculator that uses those tables is not released yet.
