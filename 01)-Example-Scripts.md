@@ -24,6 +24,7 @@ The scripts for the three **baselined** CGI coronagraph modes are:
 If you have **custom** coronagraph designs that you want to use instead, you can use the modified versions in which you have to specify the mask files in a similar format to the baselined designs:
 * **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLCcustom_yield.m`
 * **SPC for spectroscopy**: `EXAMPLE_defaults_WFIRST_PhaseB_PROPER_SPC_IFS_custom.m`
+In these cases, the custom mask files need to be put in sub-directories within the folders _proper-models/wfirst_cgi/data_phaseb/hlc_custom/_ for HLC or _proper-models/wfirst_cgi/data_phaseb/spc_custom/_ for SPC.
 
 Near the beginning of these scripts, make sure to add the MATLAB path the directories for the CGI proper models. For example:
 * `%--Functions for when the full model uses PROPER`
