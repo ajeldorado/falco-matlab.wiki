@@ -17,12 +17,11 @@ All the pieces of the end-to-end WFIRST CGI diffractive optics model are availab
 
 4. The WFIRST CGI example scripts are located in the FALCO repository in the folder _falco-matlab/wfirst_modeling/_. 
 The scripts for the three **baselined** CGI coronagraph modes are:
-* **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLC_yield.m`
+* **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLC_baseline.m`
 * **SPC for spectroscopy**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_SPC_IFS_baseline.m`
-* **SPC for wide-FOV imaging**: _no script yet_
-
+* **SPC for wide-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_SPC_WFOV_baseline.m`
 If you have **custom** coronagraph designs that you want to use instead, you can use the modified versions in which you have to specify the mask files in a similar format to the baselined designs:
-* **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLCcustom_yield.m`
+* **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLC_custom.m`
 * **SPC for spectroscopy**: `EXAMPLE_defaults_WFIRST_PhaseB_PROPER_SPC_IFS_custom.m`
 In these cases, the custom mask files need to be put in sub-directories within the folders _proper-models/wfirst_cgi/data_phaseb/hlc_custom/_ for HLC or _proper-models/wfirst_cgi/data_phaseb/spc_custom/_ for SPC. 
 
