@@ -14,6 +14,7 @@ The main scripts for the three **baselined** CGI coronagraph modes are:
 * **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLC_baseline.m`
 * **SPC for spectroscopy**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_SPC_IFS_baseline.m`
 * **SPC for wide-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_SPC_WFOV_baseline.m`
+
 If you have **custom** coronagraph designs that you want to use instead, you can use the modified versions in which you have to specify the mask files in a similar format to the baselined designs:
 * **HLC for narrow-FOV imaging**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_HLC_custom.m`
 * **SPC for spectroscopy**: `EXAMPLE_main_WFIRST_PhaseB_PROPER_SPC_IFS_custom.m`
