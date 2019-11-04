@@ -5,9 +5,9 @@ All the pieces of the end-to-end WFIRST CGI diffractive optics model are availab
 **Steps**
 1. Install FALCO from Github and PROPER from SourceForge. Refer to the [installation instructions](https://github.com/ajeldorado/falco-matlab/wiki/00%29-Installation-Instructions).
 
-2. Clone or download the WFIRST CGI PROPER model repository from [https://github.com/ajeldorado/proper-models](https://github.com/ajeldorado/proper-models). It can be installed in any path; you just have to add that path to the Matlab path when running FALCO. Unzip the four zipped files in _proper-models/wfirst_cgi/data_phaseb/_.
+2. Clone or download the WFIRST CGI PROPER model repository from [https://github.com/ajeldorado/proper-models](https://github.com/ajeldorado/proper-models). It can be installed in any path; you just have to add that path to the Matlab path when running FALCO. This repo contains only PROPER models; to obtain the data files, see Step 3.
 
-3. Download the wavefront error maps for the WFIRST CGI optics from the [IPAC website](https://wfirst.ipac.caltech.edu/sims/Coronagraph_public_images.html#Error_Maps). The zipped folder is called _maps.zip_. Unzip the file _maps.zip_ and then move all the contents of that folder to the folder _proper-models/wfirst_cgi/data_phaseb/maps/_.
+3. Download the zipped data files for the WFIRST CGI optics (coronagraph masks, wavefront error maps, and polarization aberration maps) from the [IPAC website](https://wfirst.ipac.caltech.edu/sims/Coronagraph_public_images.html#Error_Maps). Move the zipped folder to the desired location on your computer and then unzip it. The unzipped folder is named _phaseb_data_. In the `EXAMPLE_defaults*` files mentioned next in Step 4., change the string variable `mp.full.data_dir` to be the full path to _phaseb_data_.
 
 4. The WFIRST CGI example scripts are located in the FALCO repository in the folder _falco-matlab/wfirst_modeling/_. 
 The scripts for the three **baselined** CGI coronagraph modes are:
