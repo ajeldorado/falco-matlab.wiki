@@ -24,6 +24,11 @@ Near the beginning of these scripts, make sure to add the MATLAB path the direct
 * `%--Functions for when the full model uses PROPER`
 * `addpath('~/Repos/proper-models/wfirst_cgi/models_phaseb/matlab');`
 * `addpath('~/Repos/proper-models/wfirst_cgi/models_phaseb/matlab/examples');`
-You will need to change the value of the variable `mp.full.input_field_rootname`, which is the absolute path and filename prefix of the pupil E-field files that need to be saved out from the PROPER model. You will also need to open the `EXAMPLE_defaults_*` file called at the beginning of the main script and edit the variable `mp.full.data_dir` to be the absolute path to your installation of _phaseb_data_. If you are testing a custom (non-baselined) design, you will need to define the paths and filenames for your custom masks. 
+
+You will need to change the value of the variable `mp.full.input_field_rootname`, which is the absolute path and filename prefix of the pupil E-field files that need to be saved out from the PROPER model. You can choose any path for this.
+
+You will also need to open the `EXAMPLE_defaults_*` file called at the beginning of the main script and edit the variable `mp.full.data_dir` to be the absolute path to your installation of _phaseb_data_. 
+
+If you are testing a custom (non-baselined) design, you will need to define the paths and filenames for your custom masks. 
 
 Ignore everything in each of the main scripts after the line saying, `% FLUX RATIO NOISE (FRN) ANALYSIS SECTIONS`. That code computes tables of performance values used for planet yield performance. The actual calculator that uses those tables is not released yet.
