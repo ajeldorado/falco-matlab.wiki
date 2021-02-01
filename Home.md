@@ -10,12 +10,11 @@ Refer to the SPIE conference paper "Fast Linearized Coronagraph Optimizer (FALCO
 DOI: 10.1117/12.2313812
 
 Developed by A.J. Riggs at the Jet Propulsion Laboratory, California Institute of Technology.
-Significant contributions and testing were done by Garreth Ruane, Erkin Sidick, and Carl Coker.
-
+Significant contributions and testing were done by Garreth Ruane, Erkin Sidick, Carl Coker, Jorge Llop-Sayson, Luis Marchen, and Felipe Fregoso.
  
 # What is FALCO?
 
-The Fast Linearized Coronagraph Optimizer (FALCO) is an open-source toolbox of routines and example scripts for coronagraphic focal plane wavefront correction. The goal of FALCO is to provide a free, modular framework for the simulation or testbed operation of several common types of coronagraphs, and the design of coronagraphs that use wavefront control algorithms to shape deformable mirrors (DMs) and masks. FALCO includes routines for pair-wise probing estimation of the complex electric field and Electric Field Conjugation (EFC) control, and we ask the community to contribute other wavefront correction algorithms and optical layouts. FALCO utilizes and builds upon PROPER, an established optical propagation library. The key innovation in FALCO is the rapid computation of the linearized response matrix for each DM, which facilitates re-linearization after each control step for faster DM-integrated coronagraph design and wavefront correction experiments. FALCO is freely available as source code in MATLAB at github.com/ajeldorado/falco-matlab and is in development in Python 3.
+The Fast Linearized Coronagraph Optimizer (FALCO) is an open-source toolbox of routines and example scripts for coronagraphic focal plane wavefront correction. The goal of FALCO is to provide a free, modular framework for the simulation or testbed operation of several common types of coronagraphs, and the design of coronagraphs that use wavefront control algorithms to shape deformable mirrors (DMs) and masks. FALCO includes routines for pair-wise probing estimation of the complex electric field and Electric Field Conjugation (EFC) control, and we ask the community to contribute other wavefront correction algorithms and optical layouts. FALCO utilizes and builds upon PROPER, an established optical propagation library. The key innovation in FALCO is the rapid computation of the linearized response matrix for each DM, which facilitates re-linearization after each control step for faster DM-integrated coronagraph design and wavefront correction experiments. FALCO is freely available as source code in MATLAB at github.com/ajeldorado/falco-matlab and in Python 3 at github.com/ajeldorado/falco-python.
 
 
 # Documentation and Support
@@ -27,7 +26,7 @@ For now, the only documentation is available at the Github Wiki at [https://gith
 
 # Version History
 
-Upcoming: In Version 3.1, there will be the first "full models" that differ from the compact model and look like actual testbeds or instrument layouts. More coronagraph types will be added back in that were not fully converted in the Version 3.0 release.
+Upcoming: In Version 4.1, there will be the first "full models" that differ from the compact model and look like actual testbeds or instrument layouts.
 
 February 28, 2018: Version 3.0 released. Version 3 should be the first stable version of FALCO and be supported for some time. Version 3 was re-designed to be expandable for many people's different needs and uses without them having to overwrite each other's features.
   - Wavefront estimation added (pairwise probing with batch process and Kalman filter).
