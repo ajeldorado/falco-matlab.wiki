@@ -10,5 +10,7 @@ To learn how some key functions work and see their outputs, please look at and r
 
 # Roman Coronagraph Instrument Examples
 
-Scripts to run high-order WFSC (HOWFSC) with the Roman Coronagraph Instrument (CGI) model are provided in the folder `falco-matlab/roman/`. These require you to download the [CGISim](https://sourceforge.net/projects/cgisim/) package.
+Scripts to run high-order WFSC (HOWFSC) with the Roman Coronagraph Instrument (CGI) model are provided in the folder `falco-matlab/roman/`. These require you to download the [CGISim](https://sourceforge.net/projects/cgisim/) package. The paper describing all the Roman CGI coronagraph mask configurations is available [here](https://arxiv.org/abs/2108.05986).
+
+Descriptsion 
 
