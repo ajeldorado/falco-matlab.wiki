@@ -1,3 +1,0 @@
-# Simple Examples
-
-Please look at files in the folder `falco-matlab/main/` starting with `EXAMPLE_main_*` to see several working example scripts of what FALCO can do. All the scripts in this folder use a toy full model that includes only the key planes for the coronagraph. These are useful for coronagraph design or basic testing of an optical system. To see an example that includes all the optics with aberrations, read the next section.
