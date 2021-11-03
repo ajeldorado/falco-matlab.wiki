@@ -2,11 +2,7 @@
 
 1) You need a MATLAB license and an install of MATLAB. Multi-wavelength simulations may need a desktop computer or server instead of a laptop to run. Monochromatic and/or lower-resolution trials usually run quickly on a laptop with a few GB of RAM.
 
-2) Linking to PROPER (in MATLAB): Download the latest MATLAB version of the PROPER optical propagation library from SourceForge at [https://sourceforge.net/projects/proper-library/](https://sourceforge.net/projects/proper-library/). Wherever you decide to unzip and place the PROPER library on your machine, add the path to the PROPER folder to the MATLAB path. 
-  A) You can temporarily do that by defining the variable *mp.path.proper* in each main script of config file you use, or 
-  B) (better, but may not work on servers with restricted write permissions) Permanently adding PROPER to the MATLAB path with the commands 
-       addpath(path/to/proper); savepath;
-     where "path/to/proper" is the absolute file path on your computer for the PROPER directory. The command *savepath* will keep the directory you included in the "pathdef.m" file that MATLAB uses to look for the functions is expects. The *pathdef.m* file might not be writeable on a server without admin privileges. 
+2) Clone or download the falco-matlab repo to your computer. Cloning via git is preferred so that you can pull updates from GitHub.
 
 3) Try to run one the example script file _EXAMPLE_try_running_FALCO.m_ in the sub-folder *falco-matlab/main*. The only needed modifications are the FALCO and PROPER file path definitions listed near the very top of the script to be for your computer. FALCO must know where the FALCO library resides (given by "mp.path.falco") and where the PROPER library resides (given by *mp.path.proper* if it is not in MATLAB's path already). If the example script runs through with no errors, then all the file paths are set correctly.
 
@@ -15,7 +11,7 @@
 
 # Matlab Versions and Libraries
 
-FALCO was built and tested in Matlab 2017a and b. It may still work on older versions, but functionality is not guaranteed.
+FALCO was built and tested in Matlab 2020b. It may still work on older versions, but functionality is not guaranteed.
 
 No Matlab toolboxes should be required for FALCO. However, the Parallel Computing Toolbox or Distributed Computing Toolbox can be used to parallelize some repetitive calculations by changing the value of a flag, *mp.flagParfor = true;*. 
 
