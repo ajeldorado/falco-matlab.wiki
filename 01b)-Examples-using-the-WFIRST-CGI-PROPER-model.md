@@ -1,3 +1,8 @@
+# DEPRECATED: Please use Phase C examples instead.
+
+These examples are for Phase B. Please use the newer, Phase C example scripts for the Roman Space Telescope as described here: https://github.com/ajeldorado/falco-matlab/wiki/01-Example-Scripts#roman-coronagraph-instrument-examples.
+
+
 # End-to-end WFSC Modeling of the WFIRST CGI with the Official PROPER Model and FALCO
 
 All the pieces of the end-to-end WFIRST CGI diffractive optics model are available online but in separate places. The models provided allow you to simulate high-order wavefront sensing and control (WFSC) (that is, pair-wise probing and Electric Field Conjugation [EFC]) for each of the three coronagraph designs baselined for Phase B of the project. The key feature of these models is that they use a standalone PROPER prescription of the CGI as the full model in FALCO. This framework can be copied for other projects to use FALCO for WFSC and PROPER for a realistic full model.
