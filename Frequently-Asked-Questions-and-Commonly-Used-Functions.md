@@ -10,7 +10,7 @@ Q: How can I find the current mean Normalized Intensity (NI) inside the scoring 
 
 A. If you already have the image in units of NI (if not use the function above), execute the following commands `mean(summed_img(mp.Fend.corr.mask))` or `mean(summed_img(mp.Fend.score.mask))` where `summed_img `is your image in units of NI. Last updated: 07 Nov 2023 (PKP) <br><br>
 
-Q: How can I simulate using FALCO on a testbed?
+Q: How can I simulate a testbed using FALCO?
 
 A: Set mp.flagSim to true. Last updated: 19 Mar 2024 (PKP) <br><br>
 
