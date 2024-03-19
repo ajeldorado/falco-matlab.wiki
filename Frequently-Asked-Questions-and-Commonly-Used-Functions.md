@@ -3,7 +3,7 @@ Q: I just finished a FALCO run. How can I find the mean Normalized Intensity vs 
 A: It's stored in `out.InormHist`. Last updated: 06 Nov 2023 (PKP)
 
 
-
+<br><br>
 
 Q: How can I use the science camera to take an image of the dark hole with the testbed (real or simulated) in its current state?
 
