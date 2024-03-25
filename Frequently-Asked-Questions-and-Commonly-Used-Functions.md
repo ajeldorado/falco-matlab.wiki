@@ -17,3 +17,6 @@ A: Set mp.flagSim to true. Last updated: 19 Mar 2024 (PKP) <br><br>
 Q: How can I add noise to my images, when doing simulations?
 
 A: In falco_set_optional_variables.m set mp.flagImageNoise = true. The falco_get_summed_image.m  will eventually call the  falco_add_noise_to_subband_image.m function. The call stack looks like: falco_get_summed_image.m -> falco_get_sbp_image.m -> falco_get_sim_sbp_image.m -> falco_add_noise_to_subband_image.m. Last updated: 19 Mar 2024 (PKP) <br><br>
+
+Q: What variable stores the scoring region mask and correction region mask? 
+A: mp.Fend.score.mask and mp.Fend.corr.mask. Last updated: 25 Mar 2024 (PKP) <br><br>
