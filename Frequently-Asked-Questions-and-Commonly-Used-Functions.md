@@ -25,7 +25,7 @@ A: mp.Fend.score.mask and mp.Fend.corr.mask. Last updated: 25 Mar 2024 (PKP) <br
 
 Q: How do I find the images of the probes? <br>
 A: Each iteration generates a .mat file called probing_data_XX.mat. When you load the in MATLAB, there is a struct called ev. The variable ev.imageArray holds a Npix_eta x Npix_xi x 1+2*NprobePairs x Nsbp size of probing images. The reason why the third dimension is 1+2*Npairs
- is because the first image is the unprobed images, the second image is first image of the first pairwise probe, the third image is the second image of the first pairwise probe, etc.
+ is because the first image is the unprobed images, the second image is first image of the first pairwise probe, the third image is the second image of the first pairwise probe, etc.<br><br>
 
-Q: How do I plot the SVD?
+Q: How do I plot the SVD?<br>
 A: There is a flag variable in FALCO: mp.flagSVD
