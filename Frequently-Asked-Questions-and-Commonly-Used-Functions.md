@@ -27,3 +27,5 @@ Q: How do I find the images of the probes? <br>
 A: Each iteration generates a .mat file called probing_data_XX.mat. When you load the in MATLAB, there is a struct called ev. The variable ev.imageArray holds a Npix_eta x Npix_xi x 1+2*NprobePairs x Nsbp size of probing images. The reason why the third dimension is 1+2*Npairs
  is because the first image is the unprobed images, the second image is first image of the first pairwise probe, the third image is the second image of the first pairwise probe, etc.
 
+Q: How do I plot the SVD?
+A: There is a flag variable in FALCO: mp.flagSVD
